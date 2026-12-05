@@ -2,6 +2,8 @@
 
 A quote-comparison worksheet and sourcing checklist for importers and wholesale buyers. Maintained by [Frigoyi (Bilacor S.A.)](https://frigoyi-uy.com/), a Uruguayan beef exporter.
 
+Browse the [21 Uruguay beef buyer guides](buyer-guides.md) for product specifications, shipping, receiving and purchase planning.
+
 ## Compare supplier quotes
 
 Copy the CSV header into a spreadsheet and enter one row per quote. Use the same destination, product specification, currency and weight unit for each comparison.
